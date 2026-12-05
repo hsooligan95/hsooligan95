@@ -12,10 +12,10 @@ general-purpose languages (AWS CDK and CloudFormation in TypeScript, Python, and
 with deep experience in serverless systems, deployment orchestration, and multi-cloud
 environments — including AWS GovCloud region deployments.
 
-Currently at **GDH Consulting** as an AWS Software Engineer. Previously at
-**Amazon Web Services** (System Development Engineer, GovCloud deployments) and
-**Athena Sciences** (Software Engineer / Solutions Architect on mission-planning and
-simulation systems).
+Currently at **Athena Sciences**. Previously at **GDH Consulting** as an AWS
+Software Engineer, at **Amazon Web Services** (System Development Engineer,
+GovCloud deployments), and earlier at **Athena Sciences** (Software Engineer /
+Solutions Architect on mission-planning and simulation systems).
 
 ## Skills
 
